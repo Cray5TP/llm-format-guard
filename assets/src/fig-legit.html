@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter;letter-spacing:-.02em;margin:6px 0 14px}
+.r{display:grid;grid-template-columns:260px 1fr 70px;gap:12px;align-items:center;height:34px}.r .n{font:500 13px 'JetBrains Mono'}.r .v{font:600 13px 'JetBrains Mono';text-align:right;color:var(--haiku)}.b{height:14px;border-radius:4px;background:var(--haiku)}
+.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono';color:var(--text-tertiary)}</style></head><body><div class="frame">
+<div class="eyebrow">Fig. false rejects · MEASURED</div><h2 id="h"></h2><div id="r"></div><div class="note">Variants are generated from the same documents as the mutations: breaks, bold/italic/highlight, nesting, whitespace noise, CRLF, a fenced reply.</div></div><script>
+const P=DATA.R.guard.per_category,ks=Object.keys(P).filter(k=>k.startsWith('legit:'));
+h.textContent=DATA.R.guard.false_rejects+' of '+DATA.R.guard.legit_cases+' legitimate rewrites rejected';
+r.innerHTML=ks.map(k=>`<div class="r"><span class="n">${k.slice(6).replace(/_/g,' ')}</span><div class="b" style="width:${P[k].right/P[k].total*100}%"></div><span class="v">${P[k].right}/${P[k].total}</span></div>`).join('');
+</script></body></html>

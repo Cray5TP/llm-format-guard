@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-format-guard"
+version = "0.1.0"
+description = "Let an LLM add paragraph breaks and emphasis to your text, and prove it changed nothing else."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+llm-format-guard = "llm_format_guard.cli:main"
+
+[tool.setuptools]
+packages = ["llm_format_guard"]

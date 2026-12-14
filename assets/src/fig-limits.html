@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter;letter-spacing:-.02em;margin:6px 0 14px}
+.d{padding:9px 14px;margin-bottom:8px;border-radius:10px;display:flex;justify-content:space-between;gap:12px;font:400 13px/1.4 Inter}.d b{font:600 12px 'JetBrains Mono';color:var(--sonnet);white-space:nowrap}
+.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono';color:var(--text-tertiary)}</style></head><body><div class="frame">
+<div class="eyebrow">Fig. blind spots · MEASURED (each case run through check())</div><h2>What the guard accepts although the text differs</h2><div id="r"></div>
+<div class="note">These are listed, not counted in the 100%. Use whitespace="words" for spaced languages; "ignore" only for CJK.</div></div><script>
+r.innerHTML=DATA.R.blind_spots.map(b=>`<div class="card d"><span>${b.case}</span><b>${b.accepted?'ACCEPTED':'rejected'}</b></div>`).join('');
+</script></body></html>

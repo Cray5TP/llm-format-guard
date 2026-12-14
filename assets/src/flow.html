@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script>
+<style>
+.frame{width:960px;height:540px;padding:30px 40px}
+.top{display:flex;justify-content:space-between;align-items:baseline}.top h2{font:700 22px Inter;letter-spacing:-.01em}
+.box{position:absolute;left:40px;right:40px;padding:16px 20px}
+.box .l{font:500 12px 'JetBrains Mono';color:var(--text-secondary);margin-bottom:8px}
+.box pre{font:400 16px/1.6 'JetBrains Mono';white-space:pre-wrap;color:var(--text-primary);min-height:26px}
+mark{background:rgba(210,142,5,.35);color:inherit;padding:0 2px;border-radius:3px}b.x{font-weight:700}
+.bad{background:rgba(231,102,36,.35);border-radius:3px;padding:0 2px}
+.v{position:absolute;left:40px;right:40px;bottom:30px;height:150px;padding:18px 22px}
+.v .h{font:700 30px 'JetBrains Mono'}.v .m{font:400 14px/1.5 'JetBrains Mono';color:var(--text-secondary);margin-top:10px}
+</style></head><body><div class="frame">
+<div class="top"><h2>The LLM formats. The guard checks.</h2><span class="eyebrow">llm-format-guard</span></div>
+<div class="card box" style="top:84px"><div class="l">ORIGINAL</div><pre id="o"></pre></div>
+<div class="card box" style="top:184px;height:140px"><div class="l" id="ll">LLM OUTPUT</div><pre id="g"></pre></div>
+<div class="card v" id="v"><div class="h" id="vh"></div><div class="m" id="vm"></div></div></div>
+<script>
+const F=DATA.flow,esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function md(s,bad){return esc(s).replace(/==(.+?)==/g,'<mark>$1</mark>').replace(/\*\*(.+?)\*\*/g,'<b class="x">$1</b>').replace(bad?/(12 mg)/:/$^/,'<span class="bad">$1</span>');}
+const ease=x=>Math.max(0,Math.min(1,x));
+function render(t){
+  document.getElementById('o').textContent=F.o;
+  const scene=t<5?0:1, u=scene?t-5:t, txt=scene?F.b:F.g;
+  const n=Math.floor(ease((u-0.4)/1.8)*txt.length);
+  document.getElementById('g').innerHTML=md(txt.slice(0,n),scene&&n>=txt.indexOf('12 mg')+5);
+  document.getElementById('ll').textContent=scene?'LLM OUTPUT · changes a number':'LLM OUTPUT · breaks and emphasis only';
+  const show=u>2.6, vh=document.getElementById('vh'), vm=document.getElementById('vm'), v=document.getElementById('v');
+  v.style.opacity=show?1:0.15;
+  if(scene){vh.textContent=show?'REJECT':'checking...';vh.style.color='var(--sonnet)';vm.textContent=show?F.bm:'';v.style.borderColor=show?'var(--sonnet)':'var(--line)';}
+  else{vh.textContent=show?'OK · text is identical':'checking...';vh.style.color='var(--haiku)';vm.textContent=show?'Stripped of breaks and emphasis, both texts match word for word.':'';v.style.borderColor=show?'var(--haiku)':'var(--line)';}
+}
+render(0);
+</script></body></html>

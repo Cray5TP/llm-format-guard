@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter;letter-spacing:-.02em;margin:6px 0 14px}
+.d{padding:9px 12px;margin-bottom:7px;border-radius:10px}.d .c{font:600 11px 'JetBrains Mono';color:var(--sonnet);margin-bottom:3px}.d .m{font:400 11.5px/1.4 'JetBrains Mono';color:var(--text-primary);word-break:break-word}
+</style></head><body><div class="frame"><div class="eyebrow">Fig. diff · real output</div><h2>The first violation, with context and code points</h2><div id="r"></div></div><script>
+r.innerHTML=DATA.diffs.slice(0,4).map(d=>`<div class="card d"><div class="c">${d.cat.replace(/_/g,' ')} · ${d.lang}</div><div class="m">${d.msg.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</div></div>`).join('');
+</script></body></html>

@@ -1,0 +1,2092 @@
+{
+ "date": "2026-12-14",
+ "python": "3.12.8",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "corpus": {
+  "cases": 1869,
+  "languages": [
+   "en",
+   "de",
+   "ko",
+   "zh"
+  ],
+  "docs_per_language": 14
+ },
+ "guard": {
+  "legit_cases": 560,
+  "false_rejects": 0,
+  "false_reject_rate": 0.0,
+  "mutated_cases": 1309,
+  "detected": 1309,
+  "detection_rate": 1.0,
+  "per_category": {
+   "mutant:blank_after_table_removed": {
+    "right": 43,
+    "total": 43
+   },
+   "mutant:case_changed": {
+    "right": 28,
+    "total": 28
+   },
+   "mutant:change_number": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:code_blank_line_removed": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:code_edited": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:drop_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:duplicated_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:inline_code_edited": {
+    "right": 53,
+    "total": 53
+   },
+   "mutant:inserted_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:last_sentence_dropped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:lookalike_char": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:marker_edited": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:marker_removed": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:markers_reordered": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:nbsp_instead_of_space": {
+    "right": 42,
+    "total": 42
+   },
+   "mutant:punctuation_dropped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:quote_edited": {
+    "right": 47,
+    "total": 47
+   },
+   "mutant:stray_emphasis_marker": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:swap_adjacent_words": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:swap_sentences": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:table_cell_changed": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:table_rows_swapped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:unicode_nfd": {
+    "right": 28,
+    "total": 28
+   },
+   "mutant:word_split": {
+    "right": 42,
+    "total": 42
+   },
+   "mutant:words_joined": {
+    "right": 42,
+    "total": 42
+   },
+   "mutant:zero_width_space": {
+    "right": 52,
+    "total": 52
+   },
+   "legit:breaks_and_emphasis": {
+    "right": 112,
+    "total": 112
+   },
+   "legit:crlf_line_endings": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:emphasis": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:emphasis_in_table_quote_marker": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:fenced_llm_output": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:identity": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:nested_emphasis": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:paragraph_breaks": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:whitespace_only": {
+    "right": 56,
+    "total": 56
+   }
+  },
+  "per_language": {
+   "mutant:de": {
+    "right": 362,
+    "total": 362
+   },
+   "mutant:en": {
+    "right": 346,
+    "total": 346
+   },
+   "mutant:ko": {
+    "right": 344,
+    "total": 344
+   },
+   "mutant:zh": {
+    "right": 257,
+    "total": 257
+   },
+   "legit:de": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:en": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:ko": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:zh": {
+    "right": 140,
+    "total": 140
+   }
+  },
+  "wrong": []
+ },
+ "naive_baseline": {
+  "legit_cases": 560,
+  "false_rejects": 0,
+  "false_reject_rate": 0.0,
+  "mutated_cases": 1309,
+  "detected": 976,
+  "detection_rate": 0.745607333842628,
+  "per_category": {
+   "mutant:blank_after_table_removed": {
+    "right": 0,
+    "total": 43
+   },
+   "mutant:case_changed": {
+    "right": 28,
+    "total": 28
+   },
+   "mutant:change_number": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:code_blank_line_removed": {
+    "right": 0,
+    "total": 56
+   },
+   "mutant:code_edited": {
+    "right": 0,
+    "total": 56
+   },
+   "mutant:drop_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:duplicated_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:inline_code_edited": {
+    "right": 53,
+    "total": 53
+   },
+   "mutant:inserted_word": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:last_sentence_dropped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:lookalike_char": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:marker_edited": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:marker_removed": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:markers_reordered": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:nbsp_instead_of_space": {
+    "right": 0,
+    "total": 42
+   },
+   "mutant:punctuation_dropped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:quote_edited": {
+    "right": 47,
+    "total": 47
+   },
+   "mutant:stray_emphasis_marker": {
+    "right": 0,
+    "total": 52
+   },
+   "mutant:swap_adjacent_words": {
+    "right": 52,
+    "total": 52
+   },
+   "mutant:swap_sentences": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:table_cell_changed": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:table_rows_swapped": {
+    "right": 56,
+    "total": 56
+   },
+   "mutant:unicode_nfd": {
+    "right": 28,
+    "total": 28
+   },
+   "mutant:word_split": {
+    "right": 0,
+    "total": 42
+   },
+   "mutant:words_joined": {
+    "right": 0,
+    "total": 42
+   },
+   "mutant:zero_width_space": {
+    "right": 52,
+    "total": 52
+   },
+   "legit:breaks_and_emphasis": {
+    "right": 112,
+    "total": 112
+   },
+   "legit:crlf_line_endings": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:emphasis": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:emphasis_in_table_quote_marker": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:fenced_llm_output": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:identity": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:nested_emphasis": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:paragraph_breaks": {
+    "right": 56,
+    "total": 56
+   },
+   "legit:whitespace_only": {
+    "right": 56,
+    "total": 56
+   }
+  },
+  "per_language": {
+   "mutant:de": {
+    "right": 265,
+    "total": 362
+   },
+   "mutant:en": {
+    "right": 252,
+    "total": 346
+   },
+   "mutant:ko": {
+    "right": 250,
+    "total": 344
+   },
+   "mutant:zh": {
+    "right": 209,
+    "total": 257
+   },
+   "legit:de": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:en": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:ko": {
+    "right": 140,
+    "total": 140
+   },
+   "legit:zh": {
+    "right": 140,
+    "total": 140
+   }
+  },
+  "wrong": [
+   {
+    "doc": "en-0",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-0",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-0",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-0",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-0",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-0",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-1",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-2",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-3",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-4",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-5",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-6",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-7",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-8",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-9",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-10",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-11",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-12",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "en-13",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-0",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-1",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-2",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-3",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-4",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-5",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-6",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-7",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-8",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-9",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-10",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-11",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-12",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "de-13",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-0",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-1",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-2",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-3",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-4",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-5",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-6",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-7",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-8",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-9",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-10",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-11",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-12",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "nbsp_instead_of_space",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "word_split",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "words_joined",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "ko-13",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-0",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-0",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-0",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-1",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-1",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-1",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-1",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-2",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-2",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-3",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-3",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-3",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-4",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-4",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-4",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-4",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-5",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-5",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-5",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-5",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-6",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-6",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-6",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-7",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-7",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-7",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-8",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-8",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-8",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-8",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-9",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-9",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-9",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-9",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-10",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-10",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-10",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-11",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-11",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-11",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-12",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-12",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-12",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-12",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-13",
+    "category": "stray_emphasis_marker",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-13",
+    "category": "blank_after_table_removed",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-13",
+    "category": "code_edited",
+    "expect_ok": false
+   },
+   {
+    "doc": "zh-13",
+    "category": "code_blank_line_removed",
+    "expect_ok": false
+   }
+  ]
+ },
+ "speed": {
+  "en_10000": {
+   "chars": 10171,
+   "median_ms": 6.065599991416093,
+   "ms_per_10k_chars": 5.963622054287772
+  },
+  "en_100000": {
+   "chars": 102507,
+   "median_ms": 55.70204999821726,
+   "ms_per_10k_chars": 5.433975240541354
+  },
+  "ko_10000": {
+   "chars": 10657,
+   "median_ms": 5.575550007051788,
+   "ms_per_10k_chars": 5.2318194680039305
+  },
+  "ko_100000": {
+   "chars": 103130,
+   "median_ms": 77.61089999985415,
+   "ms_per_10k_chars": 7.525540579836533
+  }
+ },
+ "blind_spots": [
+  {
+   "case": "ignore mode (CJK): spaces moved",
+   "accepted": true
+  },
+  {
+   "case": "literal ==a== pair in the original deleted",
+   "accepted": true
+  },
+  {
+   "case": "existing **bold** removed (allowed by design)",
+   "accepted": true
+  },
+  {
+   "case": "bullet list reflowed into one line (list items are not protected)",
+   "accepted": true
+  }
+ ]
+}
