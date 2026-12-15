@@ -26,6 +26,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="An LLM reply that only formats passes; one that changes 120 to 12 is rejected with the exact position" width="88%"></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: a plain diff of an LLM reply where 120 mg became 12 mg. Right: `llm-format-guard check` on the same example files. Regenerate with `python analysis/before_after.py`.
+
 ## 🤔 Why
 
 "Make this more readable" sounds harmless, but models also fix a number, reword a sentence, drop a link or turn a hyphen into a look-alike dash while they are at it. You cannot spot that by eye in a 3,000-word post. This guard makes formatting a **checked** operation: the model may add paragraph breaks and emphasis markup, and nothing else survives.

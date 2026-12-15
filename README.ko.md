@@ -25,6 +25,12 @@
 
 <p align="center"><img src="assets/flow.gif" alt="서식만 바꾼 답은 통과하고, 120을 12로 바꾼 답은 정확한 위치와 함께 거부돼요" width="88%"></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+왼쪽은 LLM이 120 mg를 12 mg로 바꾼 답을 그냥 diff로 본 모습, 오른쪽은 같은 예제 파일에 `llm-format-guard check`를 돌린 실제 출력이에요. `python analysis/before_after.py`로 다시 만들 수 있어요.
+
 ## 🤔 왜 만들었나요
 
 "읽기 쉽게 다듬어 줘"라고 시키면 모델이 숫자를 고치거나, 문장을 바꾸거나, 링크를 빼먹거나, 하이픈을 모양만 비슷한 다른 문자로 바꾸기도 해요. 3,000단어짜리 글에서는 눈으로 찾을 수 없어요. 그래서 서식 작업을 **검증되는 작업**으로 만들었어요. 모델은 문단 나누기와 강조 표시만 할 수 있고, 그 밖의 변경은 통과하지 못해요.
