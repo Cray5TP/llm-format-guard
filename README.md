@@ -26,6 +26,32 @@
 
 <p align="center"><img src="assets/flow.gif" alt="An LLM reply that only formats passes; one that changes 120 to 12 is rejected with the exact position" width="88%"></p>
 
+## 🙋 New here?
+
+Large language models (chatbots like ChatGPT or Claude) are often asked to "make this text easier to read". The risk is that they quietly change something else too: a number, a word, a link. `llm-format-guard` is a safety check you run on the reply. The model may only add paragraph breaks and bold or italic marks; if anything else changed, the check says no and shows you the first changed character. It is for people who let an AI tidy blog posts, notes or documents and need to be sure the content stayed the same. The headline "1,309 of 1,309 sneaky edits caught" means: in a test with 1,309 texts that had been secretly altered, the check rejected every one, and it wrongly rejected none of the 560 texts that were only reformatted.
+
+### 📖 Words used here
+
+- **LLM (large language model)**: an AI that writes text, such as ChatGPT or Claude.
+- **Markdown**: a plain-text way to write formatting, like `**bold**` for bold text and a blank line for a new paragraph.
+- **Mutation**: a deliberate small damage to a text for testing, such as changing a digit or dropping a word. If the guard rejects it, the guard works.
+- **Legit rewrite**: a change that only touches formatting (blank lines, bold, italic). The guard must accept it.
+- **Baseline**: a simpler, weaker check used for comparison. Here it ignores all spaces and star signs, and still misses about a quarter of the sneaky edits.
+- **Unicode code point**: the unique number every character has inside a computer. Two letters that look the same can have different numbers, for example a Cyrillic "е" and a Latin "e".
+- **Look-alike character**: a different letter that looks like another one, such as a Cyrillic "е" that looks like an English "e". Easy for people to miss.
+- **NBSP / zero-width space**: invisible space characters that look like nothing or like a normal space but are different characters.
+- **NFC / NFD**: two ways to store the same accented or Korean letter inside a computer. They look the same on screen but are different data.
+- **Regex (regular expression)**: a short pattern that describes text to find, like `[IMAGE: ...]`. Here you use it to mark parts that must never change.
+- **Protected span / sentinel**: a part of the text that must stay identical. The tool swaps it for one placeholder character while comparing.
+- **Fenced / inline code**: code shown in a block between three backticks, or inside single backticks in a sentence.
+- **CRLF**: the invisible line-break code used on Windows.
+- **CLI and exit code**: CLI is a program you run by typing a command. The exit code is the small number it gives back: 0 means ok, 1 means rejected, 2 means you used it wrongly.
+- **ms (millisecond)**: one thousandth of a second.
+- **Median / CPU thread**: the middle value of many runs; one thread means the program used a single worker of the processor.
+- **Seed**: a fixed number that makes "random" test data the same every time.
+- **Atomic swap / backup**: replacing a file in one step so it is never half written, and keeping a copy of the old file first.
+- **pip / dependency**: pip installs Python programs; a dependency is another package your program needs. This one needs none.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -108,6 +134,8 @@ python -m llm_format_guard apply post.md formatted.md --backup-dir backups     #
 How it was measured (2026-12-14, Windows 11, AMD64 Family 25 CPU, Python 3.12.8, one thread): `python analysis/bench.py` builds 1,869 cases from fixed seeds (14 generated documents per language, 4 languages) and writes [analysis/results.json](analysis/results.json). 560 are legitimate rewrites that must pass; 1,309 are mutations (26 classes) that must be rejected: dropped, duplicated, inserted, swapped words and sentences, changed digits, Cyrillic and full-width look-alikes, zero-width space, NBSP instead of a space, split and joined words, dropped punctuation, NFC to NFD, stray emphasis markers, edited or reordered markers, table cells and rows, quote lines, code edits, a removed blank line after a table or inside code. The baseline deletes `*`, `=` and every whitespace character from both texts and compares; it misses 333 of the 1,309 (word splits and joins, NBSP, stray markers, anything inside code, a blank line after a table).
 
 Speed is the median of 100 runs at 10k characters and 30 runs at 100k. Repeated runs moved between 5 and 9 ms per 10k characters, so read it as "single-digit milliseconds".
+
+**How to read the numbers.** Detection rate: higher is better, and 100% is the goal, but remember it only covers the 26 kinds of damage tested (see Limits). Legit rewrites rejected: the good value is 0, because every rejection of a harmless reformat is a false alarm that would make you distrust the tool. Time per 10,000 characters: lower is better; a few milliseconds means you will not notice the check even on long posts. The baseline's 74.6% shows why a simple "ignore spaces" comparison is not enough: about one sneaky edit in four gets through.
 
 ## ⚙️ How it works
 
