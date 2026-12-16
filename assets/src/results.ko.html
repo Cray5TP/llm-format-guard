@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:720px;padding:34px 44px}
+h2{font:700 26px Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.02em}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.leg{display:flex;gap:22px;font:500 13px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-secondary);margin:6px 0 14px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.r{display:grid;grid-template-columns:200px 1fr 54px;align-items:center;gap:10px;height:37px}
+.r .n{font:500 13px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';white-space:nowrap}
+.bt{position:relative;height:26px}.bt i{position:absolute;left:0;height:11px;border-radius:3px}.bt u{position:absolute;left:0;width:100%;height:11px;border-radius:3px;background:#242424}
+.r .v{font:600 12px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';text-align:right;color:var(--text-secondary)}
+.foot{position:absolute;left:44px;right:44px;bottom:16px;font:400 12px/1.5 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-tertiary)}
+</style></head><body><div class="frame">
+<div class="top"><h2 id="t"></h2><span class="eyebrow">MEASURED · 합성 말뭉치 · 시드 고정</span></div>
+<div class="leg"><span><span class="dot" style="background:var(--haiku)"></span> llm-format-guard</span><span><span class="dot" style="background:var(--sonnet)"></span> 공백 무시 기준선 (* = 와 모든 공백을 지우고 비교)</span><span>숫자 = 잡은 사례 / 전체 사례</span></div>
+<div class="cols" id="cols"></div>
+<div class="foot" id="f"></div></div>
+<script>
+const KO={"blank_after_table_removed": "표 뒤 빈 줄 삭제", "case_changed": "대소문자 변경", "change_number": "숫자 변경", "code_blank_line_removed": "코드 속 빈 줄 삭제", "code_edited": "코드 수정", "drop_word": "단어 삭제", "duplicated_word": "단어 중복", "inline_code_edited": "인라인 코드 수정", "inserted_word": "단어 삽입", "last_sentence_dropped": "마지막 문장 삭제", "lookalike_char": "닮은 문자", "marker_edited": "마커 수정", "marker_removed": "마커 삭제", "markers_reordered": "마커 순서 변경", "nbsp_instead_of_space": "공백 대신 NBSP", "punctuation_dropped": "문장부호 삭제", "quote_edited": "인용 수정", "stray_emphasis_marker": "엉뚱한 강조 기호", "swap_adjacent_words": "이웃 단어 맞바꿈", "swap_sentences": "문장 맞바꿈", "table_cell_changed": "표 칸 수정", "table_rows_swapped": "표 행 맞바꿈", "unicode_nfd": "유니코드 NFD", "word_split": "단어 쪼개기", "words_joined": "단어 붙이기", "zero_width_space": "제로폭 공백", "breaks_and_emphasis": "줄바꿈과 강조", "crlf_line_endings": "CRLF 줄 끝", "emphasis": "강조", "emphasis_in_table_quote_marker": "표·인용·마커 안의 강조", "fenced_llm_output": "코드 펜스로 감싼 답", "identity": "그대로", "nested_emphasis": "중첩 강조", "paragraph_breaks": "문단 나눔", "whitespace_only": "공백만 변경"};const kn=s=>KO[s]||s.replace(/_/g,' ');const g=DATA.R.guard.per_category,nv=DATA.R.naive_baseline.per_category;
+const ks=Object.keys(g).filter(k=>k.startsWith('mutant:'));
+document.getElementById('t').textContent=`변조 ${DATA.R.guard.mutated_cases}건 중 ${DATA.R.guard.detected}건을 잡았고, 정상 수정 ${DATA.R.guard.legit_cases}건 중 ${DATA.R.guard.false_rejects}건을 거부했어요`;
+const half=Math.ceil(ks.length/2);
+document.getElementById('cols').innerHTML=[ks.slice(0,half),ks.slice(half)].map(c=>'<div>'+c.map(k=>{const a=g[k],b=nv[k];return `<div class="r"><span class="n">${kn(k.slice(7))}</span><div class="bt"><u style="top:0"></u><u style="top:13px"></u><i style="top:0;width:${a.right/a.total*100}%;background:var(--haiku)"></i><i style="top:13px;width:${b.right/b.total*100}%;background:var(--sonnet)"></i></div><span class="v">${a.right}/${a.total}</span></div>`}).join('')+'</div>').join('');
+document.getElementById('f').innerHTML=`<span>변조는 제가 만든 것이라, 100%는 이 유형들에서 증명이 빈틈없다는 뜻이지 가능한 모든 변경에서 그렇다는 뜻이 아니에요. 알려진 사각지대는 한계 절을 보세요. ${DATA.R.date}, Python ${DATA.R.python}.</span>`;
+</script></body></html>

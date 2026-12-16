@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.02em;margin:6px 0 14px}
+.d{padding:9px 14px;margin-bottom:8px;border-radius:10px;display:flex;justify-content:space-between;gap:12px;font:400 13px/1.4 Inter,'Pretendard Variable','Noto Sans KR'}.d b{font:600 12px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--sonnet);white-space:nowrap}
+.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-tertiary)}</style></head><body><div class="frame">
+<div class="eyebrow">그림 사각지대 · MEASURED (사례마다 check() 실행)</div><h2>글이 달라도 가드가 받아들이는 경우</h2><div id="r"></div>
+<div class="note">이 사례들은 따로 적었고 100%에 넣지 않았어요. 띄어쓰기가 있는 언어는 whitespace="words", "ignore"는 CJK에서만 쓰세요.</div></div><script>
+const BK={"ignore mode (CJK): spaces moved": "ignore 모드(CJK): 공백 이동", "literal ==a== pair in the original deleted": "원문에 있던 ==a== 쌍을 삭제", "existing **bold** removed (allowed by design)": "원래 있던 **굵게** 제거 (설계상 허용)", "bullet list reflowed into one line (list items are not protected)": "글머리 목록을 한 줄로 합침 (목록 항목은 보호 대상이 아님)"};r.innerHTML=DATA.R.blind_spots.map(b=>`<div class="card d"><span>${BK[b.case]||b.case}</span><b>${b.accepted?'통과':'거부'}</b></div>`).join('');
+</script></body></html>

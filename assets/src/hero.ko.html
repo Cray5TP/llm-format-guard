@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script>
+<style>
+.frame{width:1280px;height:640px;padding:64px 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:52px;align-items:center}
+h1{font:800 58px/1.05 Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.015em;margin:22px 0 20px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--haiku),var(--opus));-webkit-background-clip:text;color:transparent}
+p.sub{font:400 20px/1.45 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-secondary);max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.stat{padding:34px 36px 30px;position:relative}
+.stat .big{font:700 80px/1 'JetBrains Mono','Pretendard Variable','Noto Sans KR';letter-spacing:-.05em;margin:14px 0 10px}
+.stat .lbl{font:500 18px/1.4 Inter,'Pretendard Variable','Noto Sans KR'}
+.bars{margin-top:24px;display:grid;gap:10px}
+.bar{height:14px;border-radius:4px}
+.row{display:flex;justify-content:space-between;font:500 13px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-secondary);margin-bottom:5px}
+.row b{color:var(--text-primary);font-weight:500}
+.badge{position:absolute;top:22px;right:22px;font:600 12px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:#0b0c0e;background:var(--haiku);padding:5px 9px;border-radius:6px}
+.note{font:400 14px/1.5 Inter,'Pretendard Variable','Noto Sans KR';color:var(--text-secondary);margin-top:14px}
+</style></head><body><div class="frame">
+<div>
+  <div class="eyebrow">llm-format-guard · 순수 Python · 의존성 0개</div>
+  <h1>LLM은 <em>서식</em>만 만지게 하고<br>다른 건 안 바뀌었다는 걸<br>증명하세요.</h1>
+  <p class="sub">문단 나눔과 강조만 허용해요. 단어, 숫자, 마커, 표 행 하나라도 움직이면 글 대신 정확한 diff를 돌려줘요.</p>
+  <div class="chips"><span class="chip"><span class="dot" style="background:var(--haiku)"></span>줄바꿈 <small>통과</small></span>
+  <span class="chip"><span class="dot" style="background:var(--haiku)"></span>**bold** *italic* ==mark== <small>통과</small></span>
+  <span class="chip"><span class="dot" style="background:var(--sonnet)"></span>그 밖의 변경 <small>거부</small></span></div>
+</div>
+<div class="card stat"><span class="badge">MEASURED</span>
+  <div class="eyebrow" id="e"></div><div class="big" id="b"></div><div class="lbl">잡아낸 텍스트 변조</div>
+  <div class="bars" id="bars"></div><div class="note" id="n"></div></div>
+</div>
+<script>
+const g=DATA.R.guard,n=DATA.R.naive_baseline,sp=DATA.R.speed.en_10000;
+e.textContent=`${DATA.R.corpus.cases.toLocaleString('en')} 합성 사례 · en de ko zh`;
+b.textContent=`${g.detected.toLocaleString('en')}/${g.mutated_cases.toLocaleString('en')}`;
+bars.innerHTML=`<div><div class="row"><span>llm-format-guard</span><b>${(g.detection_rate*100).toFixed(1)}%</b></div><div class="bar" style="background:var(--haiku);width:${g.detection_rate*100}%"></div></div>
+<div><div class="row"><span>공백 무시 기준선</span><b>${(n.detection_rate*100).toFixed(1)}%</b></div><div class="bar" style="background:var(--sonnet);width:${n.detection_rate*100}%"></div></div>`;
+document.getElementById('n').innerHTML=`정상 서식 ${g.legit_cases}건 중 ${g.false_rejects}건 거부 · 1만 자당 ${sp.ms_per_10k_chars.toFixed(1)} ms`;
+</script></body></html>

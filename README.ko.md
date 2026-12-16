@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="LLM은 서식만 입히고, 다른 건 안 바꿨다는 걸 증명해요. 글자 변조 1,309건 중 1,309건 적발(실측)." width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="LLM은 서식만 입히고, 다른 건 안 바꿨다는 걸 증명해요. 글자 변조 1,309건 중 1,309건 적발(실측)." width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -21,13 +21,13 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-작동-방식">⚙️ 작동 방식</a> · <a href="#%EF%B8%8F-한계">⚠️ 한계</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/results.png" alt="변조 종류별 적발률: 가드와 공백 무시 기준선" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="변조 종류별 적발률: 가드와 공백 무시 기준선" width="100%"></p>
 
 <p align="center"><img src="assets/flow.gif" alt="서식만 바꾼 답은 통과하고, 120을 12로 바꾼 답은 정확한 위치와 함께 거부돼요" width="88%"></p>
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="Before and after" width="100%"></p>
 
 왼쪽은 LLM이 120 mg를 12 mg로 바꾼 답을 그냥 diff로 본 모습, 오른쪽은 같은 예제 파일에 `llm-format-guard check`를 돌린 실제 출력이에요. `python analysis/before_after.py`로 다시 만들 수 있어요.
 
@@ -95,12 +95,12 @@ python -m llm_format_guard apply post.md formatted.md --backup-dir backups     #
 
 <table align="center">
 <tr>
-<td align="center" width="50%"><img src="assets/fig-speed.png" alt="1만 글자당 시간"><br><sub><b>그림 1</b> 1만 글자당 약 5~7.5 ms, 10만 글자까지 비례해요.</sub></td>
-<td align="center" width="50%"><img src="assets/fig-legit.png" alt="정상 서식은 모두 통과"><br><sub><b>그림 2</b> 정상 서식 560건 모두 통과해요(코드 펜스로 감싼 답 포함).</sub></td>
+<td align="center" width="50%"><img src="assets/fig-speed.ko.png" alt="1만 글자당 시간"><br><sub><b>그림 1</b> 1만 글자당 약 5~7.5 ms, 10만 글자까지 비례해요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig-legit.ko.png" alt="정상 서식은 모두 통과"><br><sub><b>그림 2</b> 정상 서식 560건 모두 통과해요(코드 펜스로 감싼 답 포함).</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="assets/fig-diff.png" alt="실제 거부 메시지"><br><sub><b>그림 3</b> 실제 메시지: 위치, 기대 값과 받은 값, 코드 포인트(영어 단어 속 키릴 "е").</sub></td>
-<td align="center" width="50%"><img src="assets/fig-limits.png" alt="못 잡는 경우"><br><sub><b>그림 4</b> 글이 달라도 통과하는 경우예요. 100%에 숨기지 않고 따로 적었어요.</sub></td>
+<td align="center" width="50%"><img src="assets/fig-diff.ko.png" alt="실제 거부 메시지"><br><sub><b>그림 3</b> 실제 메시지: 위치, 기대 값과 받은 값, 코드 포인트(영어 단어 속 키릴 "е").</sub></td>
+<td align="center" width="50%"><img src="assets/fig-limits.ko.png" alt="못 잡는 경우"><br><sub><b>그림 4</b> 글이 달라도 통과하는 경우예요. 100%에 숨기지 않고 따로 적었어요.</sub></td>
 </tr>
 </table>
 

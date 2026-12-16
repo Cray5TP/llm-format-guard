@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.02em;margin:6px 0 14px}
+.r{display:grid;grid-template-columns:210px 1fr 150px;gap:12px;align-items:center;height:56px}.r .n{font:500 14px 'JetBrains Mono','Pretendard Variable','Noto Sans KR'}.r .v{font:600 14px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';text-align:right}.b{height:20px;border-radius:4px}
+.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-tertiary)}</style></head><body><div class="frame">
+<div class="eyebrow">그림 속도 · MEASURED</div><h2>1만 자당 시간 (100번 / 30번 실행의 중앙값)</h2><div id="r"></div>
+<div class="note" id="nt"></div></div><script>
+const S=DATA.R.speed,ks=Object.keys(S),mx=Math.max(...ks.map(k=>S[k].ms_per_10k_chars))*1.15;
+r.innerHTML=ks.map(k=>{const [l,z]=k.split('_');return `<div class="r"><span class="n">${l==='en'?'영어':'한국어'} · ${(+z/1000)}k자</span><div><div class="b" style="width:${S[k].ms_per_10k_chars/mx*100}%;background:var(--haiku)"></div></div><span class="v">${S[k].ms_per_10k_chars.toFixed(1)} ms / 1만 자<br><span style="color:var(--text-secondary);font-weight:400">${S[k].median_ms.toFixed(1)} ms 합계</span></span></div>`}).join('');
+nt.textContent='코드·표·인용·마커가 든 생성 문서에 check()를 실행했어요. '+DATA.R.platform+', Python '+DATA.R.python+', '+DATA.R.date+'.';
+</script></body></html>
