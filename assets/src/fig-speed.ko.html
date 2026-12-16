@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.ko.css"><script src="data.js"></script><style>.frame{width:800px;height:450px;padding:26px 30px}h2{font:700 20px Inter,'Pretendard Variable','Noto Sans KR';letter-spacing:-.02em;margin:6px 0 14px}
 .r{display:grid;grid-template-columns:210px 1fr 150px;gap:12px;align-items:center;height:56px}.r .n{font:500 14px 'JetBrains Mono','Pretendard Variable','Noto Sans KR'}.r .v{font:600 14px 'JetBrains Mono','Pretendard Variable','Noto Sans KR';text-align:right}.b{height:20px;border-radius:4px}
-.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-tertiary)}</style></head><body><div class="frame">
+.note{position:absolute;left:30px;right:30px;bottom:20px;font:400 12px/1.5 'JetBrains Mono','Pretendard Variable','Noto Sans KR';color:var(--text-tertiary)}</style><style>body{word-break:keep-all}</style></head><body><div class="frame">
 <div class="eyebrow">그림 속도 · MEASURED</div><h2>1만 자당 시간 (100번 / 30번 실행의 중앙값)</h2><div id="r"></div>
 <div class="note" id="nt"></div></div><script>
 const S=DATA.R.speed,ks=Object.keys(S),mx=Math.max(...ks.map(k=>S[k].ms_per_10k_chars))*1.15;
